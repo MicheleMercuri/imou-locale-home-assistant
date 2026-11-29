@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Local Home Assistant configuration and state
+.storage/
+secrets.yaml
+home-assistant.log*
+home-assistant_v2.db*

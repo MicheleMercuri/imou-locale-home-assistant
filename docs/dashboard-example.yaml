@@ -1,0 +1,55 @@
+# Replace the example entity IDs with the ones on your camera's device page.
+views:
+  - title: Imou Locale · Demo camera
+    path: demo
+    cards:
+      - type: vertical-stack
+        cards:
+          - type: entities
+            title: Detection
+            show_header_toggle: false
+            entities:
+              - entity: binary_sensor.imou_locale_event_connection
+                icon: mdi:lan-connect
+              - entity: switch.imou_locale_motion_detection
+                icon: mdi:motion-sensor
+              - entity: binary_sensor.imou_locale_motion_detected
+                icon: mdi:motion-sensor
+              - entity: binary_sensor.imou_locale_person_detected
+                icon: mdi:account-outline
+              - entity: binary_sensor.imou_locale_vehicle_detected
+                icon: mdi:car-outline
+          - type: entities
+            title: Recent activity
+            show_header_toggle: false
+            entities:
+              - entity: sensor.imou_locale_last_motion_detected
+                icon: mdi:clock-outline
+              - entity: sensor.imou_locale_last_person_detected
+                icon: mdi:account-clock-outline
+              - entity: sensor.imou_locale_last_vehicle_detected
+                icon: mdi:car-clock
+      - type: vertical-stack
+        cards:
+          - type: entities
+            title: PTZ presets
+            show_header_toggle: false
+            entities:
+              - entity: select.imou_locale_ptz_preset_slot
+                icon: mdi:format-list-numbered
+              - entity: button.imou_locale_recall_selected_preset
+                icon: mdi:crosshairs-gps
+          - type: entities
+            title: Memory card
+            show_header_toggle: false
+            entities:
+              - entity: sensor.imou_locale_card_capacity
+                icon: mdi:micro-sd
+              - entity: sensor.imou_locale_card_space_used
+                icon: mdi:database-outline
+              - entity: sensor.imou_locale_card_space_free
+                icon: mdi:micro-sd
+              - entity: sensor.imou_locale_card_usage
+                icon: mdi:chart-donut
+              - entity: binary_sensor.imou_locale_memory_card_error
+                icon: mdi:alert-circle-outline
