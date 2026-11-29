@@ -1,13 +1,15 @@
 {
   "domain": "imou_locale",
   "name": "Imou Locale",
-  "codeowners": [],
+  "codeowners": ["@MicheleMercuri"],
   "config_flow": true,
   "dependencies": [
     "media_source",
     "stream"
   ],
+  "documentation": "https://github.com/MicheleMercuri/imou-locale-home-assistant",
   "integration_type": "device",
   "iot_class": "local_push",
-  "version": "2.0.6"
+  "issue_tracker": "https://github.com/MicheleMercuri/imou-locale-home-assistant/issues",
+  "version": "2.0.7"
 }

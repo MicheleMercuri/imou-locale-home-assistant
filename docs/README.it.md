@@ -23,10 +23,27 @@ Collaudata sulla **Imou IPC-K2EC-4H1W** con **Home Assistant Core 2026.11.3**. S
 
 ## Installazione
 
-1. Scarica **`imou-locale-2.0.6.zip`** dalla [release 2.0.6](https://github.com/MicheleMercuri/imou-locale-home-assistant/releases/tag/v2.0.6).
-2. Estrai lo ZIP nella cartella di configurazione di Home Assistant, accanto a `configuration.yaml`. Il percorso finale deve essere `custom_components/imou_locale/manifest.json`.
-3. Riavvia Home Assistant. Apri **Impostazioni → Dispositivi e servizi → Aggiungi integrazione** e cerca **Imou Locale**.
-4. Inserisci **indirizzo IPv4 locale**, **porta TCP** (predefinita `37777`), **nome utente** e **password locali della telecamera**. Home Assistant verifica le credenziali prima di aggiungere il dispositivo.
+### Aggiungi il repository personalizzato
+
+**[Apri Imou Locale in Home Assistant](https://my.home-assistant.io/redirect/hacs_repository/?owner=MicheleMercuri&repository=imou-locale-home-assistant&category=integration)**. Il collegamento apre il Marketplace integrato da Home Assistant 2026.11 in poi, oppure HACS sulle installazioni precedenti che lo utilizzano. Entrambi richiedono che il repository GitHub sia pubblico. Durante la revisione privata puoi usare lo ZIP descritto sotto.
+
+Per aggiungere il repository a mano, copia questo indirizzo.
+
+```text
+https://github.com/MicheleMercuri/imou-locale-home-assistant
+```
+
+- **Home Assistant 2026.11 o successivo.** Apri **Impostazioni → Marketplace → Aggiungi da link**. Se richiesto, collega GitHub. Incolla l’indirizzo e premi **Aggiungi**. Se compare la scelta del tipo, seleziona **Integrazione**. Apri **Imou Locale** e premi **Installa**.
+- **Versioni precedenti con HACS.** Apri **HACS → ⋮ → Repository personalizzati**. Incolla l’indirizzo, scegli **Integrazione** e premi **Aggiungi**. Apri **Imou Locale**, premi **Scarica** e riavvia Home Assistant.
+
+### Installa dallo ZIP
+
+1. Scarica **`imou-locale-2.0.7.zip`** dalla [release 2.0.7](https://github.com/MicheleMercuri/imou-locale-home-assistant/releases/tag/v2.0.7).
+2. Estrailo nella cartella di configurazione di Home Assistant, accanto a `configuration.yaml`. Verifica che il percorso finale sia `custom_components/imou_locale/manifest.json`, poi riavvia Home Assistant.
+
+## Collega la telecamera
+
+Dopo l’installazione completa il modulo di configurazione. Puoi aprirlo anche da **Impostazioni → Dispositivi e servizi → Aggiungi integrazione → Imou Locale**. Inserisci **indirizzo IPv4 locale**, **porta TCP** (predefinita `37777`), **nome utente** e **password locali della telecamera**. Home Assistant verifica queste credenziali prima di aggiungere il dispositivo.
 
 <img src="screenshots/setup.png" alt="Configurazione di Imou Locale con indirizzo IP, porta TCP, nome utente e password della telecamera" width="520">
 

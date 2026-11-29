@@ -21,12 +21,31 @@ Tested with the **Imou IPC-K2EC-4H1W** on **Home Assistant Core 2026.11.3**. Oth
 | Image and sound | Adjust image settings by profile, including brightness, contrast, saturation and hue. Supported controls also include night vision, microphone and speaker volume, and a short siren pulse with a separate stop button. |
 | microSD | Check capacity, usage and free space. List recordings for a given date and hour. When the camera omits free space, Home Assistant calculates it from capacity and used space and sets the `estimated` attribute to `true`. |
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
-1. Download **`imou-locale-2.0.6.zip`** from the [2.0.6 release](https://github.com/MicheleMercuri/imou-locale-home-assistant/releases/tag/v2.0.6).
-2. Extract the ZIP into the Home Assistant configuration directory, alongside `configuration.yaml`. The resulting path should be `custom_components/imou_locale/manifest.json`.
-3. Restart Home Assistant. Open **Settings → Devices & services → Add integration** and search for **Imou Locale**.
-4. Enter the camera’s **local IPv4 address**, **TCP port** (default `37777`), **local username** and **local password**. Home Assistant checks the credentials against the camera before adding it.
+### Add the custom repository
+
+**[Open Imou Locale in Home Assistant](https://my.home-assistant.io/redirect/hacs_repository/?owner=MicheleMercuri&repository=imou-locale-home-assistant&category=integration)**. This link opens the built-in Marketplace on Home Assistant 2026.11 or later, or HACS on earlier installations that use it. Both stores require a public GitHub repository. During private review, use the ZIP installation below.
+
+To add the repository by hand, copy this URL.
+
+```text
+https://github.com/MicheleMercuri/imou-locale-home-assistant
+```
+
+- In **Home Assistant 2026.11 or later**, open **Settings → Marketplace → Add from link**. Connect GitHub if prompted, paste the URL and select **Add**. If asked for a type, choose **Integration**. Open **Imou Locale** and select **Install**.
+- In **HACS on earlier installations**, open **HACS → ⋮ → Custom repositories**. Paste the URL, choose **Integration** and select **Add**. Open **Imou Locale**, select **Download** and restart Home Assistant.
+
+### Install from the release ZIP
+
+1. Download **`imou-locale-2.0.7.zip`** from the [2.0.7 release](https://github.com/MicheleMercuri/imou-locale-home-assistant/releases/tag/v2.0.7).
+2. Extract it into the Home Assistant configuration directory, alongside `configuration.yaml`. Check that the resulting path is `custom_components/imou_locale/manifest.json`, then restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
+
+## Connect your camera
+
+After installation, complete the setup form. You can also open it under **Settings → Devices & services → Add integration → Imou Locale**. Enter the camera’s **local IPv4 address**, **TCP port** (default `37777`), **local username** and **local password**. Home Assistant checks these credentials against the camera before adding it.
 
 <img src="docs/screenshots/setup.png" alt="Imou Locale setup with camera IP address, TCP port, local username and password" width="520">
 
