@@ -1,0 +1,437 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Enter the Imou camera’s IPv4 address and local credentials.",
+        "data": {
+          "host": "Camera IPv4 address",
+          "port": "Camera TCP port",
+          "username": "Local username",
+          "password": "Local password"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Enter the camera’s updated local credentials.",
+        "data": {
+          "username": "Local username",
+          "password": "Local password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to read the setting. Check the camera’s IP address, port and network connection.",
+      "invalid_auth": "The camera rejected these local credentials.",
+      "invalid_host": "Enter the local IPv4 address of the camera.",
+      "motion_unavailable": "This camera does not provide motion detection control."
+    },
+    "abort": {
+      "already_configured": "This camera is already configured.",
+      "reauth_successful": "Credentials updated."
+    }
+  },
+  "entity": {
+    "switch": {
+      "motion_detection": {
+        "name": "Motion detection"
+      },
+      "motion_recording": {
+        "name": "Record on motion"
+      },
+      "motion_snapshot": {
+        "name": "Take snapshot on motion"
+      },
+      "smart_motion": {
+        "name": "Smart motion detection"
+      },
+      "human_detection": {
+        "name": "Human detection filter"
+      },
+      "vehicle_detection": {
+        "name": "Vehicle detection filter"
+      },
+      "audio_detection": {
+        "name": "Audio detection"
+      },
+      "audio_anomaly_detection": {
+        "name": "Abnormal sound detection"
+      },
+      "privacy_mode": {
+        "name": "Privacy mode"
+      },
+      "image_mirror": {
+        "name": "Image mirror"
+      },
+      "image_flip": {
+        "name": "Image flip"
+      },
+      "osd_timestamp": {
+        "name": "On-screen date and time"
+      },
+      "osd_weekday": {
+        "name": "On-screen weekday"
+      },
+      "osd_channel_title": {
+        "name": "On-screen channel name"
+      },
+      "audio_denoise": {
+        "name": "Microphone noise reduction"
+      },
+      "main_stream_audio": {
+        "name": "Main stream audio"
+      },
+      "sub_stream_audio": {
+        "name": "Substream audio"
+      }
+    },
+    "select": {
+      "ptz_preset_slot": {
+        "name": "PTZ preset slot",
+        "state": {
+          "none": "No slot selected"
+        }
+      },
+      "smart_sensitivity": {
+        "name": "Smart detection sensitivity",
+        "state": {
+          "low": "Low",
+          "middle": "Medium",
+          "high": "High"
+        }
+      },
+      "record_mode": {
+        "name": "Recording mode",
+        "state": {
+          "auto": "Automatic",
+          "manual": "Manual",
+          "stop": "Stopped"
+        }
+      },
+      "illuminator_day": {
+        "name": "IR illumination · day profile",
+        "state": {
+          "auto": "Automatic",
+          "manual": "Manual",
+          "off": "Off"
+        }
+      },
+      "day_night_day": {
+        "name": "Day/night mode · day profile",
+        "state": {
+          "auto": "Automatic",
+          "color": "Color",
+          "black_white": "Black and white"
+        }
+      },
+      "illuminator_night": {
+        "name": "IR illumination · night profile",
+        "state": {
+          "auto": "Automatic",
+          "manual": "Manual",
+          "off": "Off"
+        }
+      },
+      "day_night_night": {
+        "name": "Day/night mode · night profile",
+        "state": {
+          "auto": "Automatic",
+          "color": "Color",
+          "black_white": "Black and white"
+        }
+      },
+      "illuminator_normal": {
+        "name": "IR illumination · normal profile",
+        "state": {
+          "auto": "Automatic",
+          "manual": "Manual",
+          "off": "Off"
+        }
+      },
+      "day_night_normal": {
+        "name": "Day/night mode · normal profile",
+        "state": {
+          "auto": "Automatic",
+          "color": "Color",
+          "black_white": "Black and white"
+        }
+      }
+    },
+    "number": {
+      "image_hue_1": {
+        "name": "Image hue · profile 1"
+      },
+      "image_hue_2": {
+        "name": "Image hue · profile 2"
+      },
+      "image_hue_3": {
+        "name": "Image hue · profile 3"
+      },
+      "audio_sensitivity": {
+        "name": "Abnormal sound sensitivity"
+      },
+      "microphone_volume": {
+        "name": "Microphone volume"
+      },
+      "speaker_volume": {
+        "name": "Speaker volume"
+      },
+      "image_brightness_1": {
+        "name": "Image brightness · profile 1"
+      },
+      "image_contrast_1": {
+        "name": "Image contrast · profile 1"
+      },
+      "image_saturation_1": {
+        "name": "Image saturation · profile 1"
+      },
+      "image_brightness_2": {
+        "name": "Image brightness · profile 2"
+      },
+      "image_contrast_2": {
+        "name": "Image contrast · profile 2"
+      },
+      "image_saturation_2": {
+        "name": "Image saturation · profile 2"
+      },
+      "image_brightness_3": {
+        "name": "Image brightness · profile 3"
+      },
+      "image_contrast_3": {
+        "name": "Image contrast · profile 3"
+      },
+      "image_saturation_3": {
+        "name": "Image saturation · profile 3"
+      },
+      "motion_region_1_sensitivity": {
+        "name": "Motion region 1 sensitivity"
+      },
+      "motion_region_1_threshold": {
+        "name": "Motion region 1 threshold"
+      },
+      "motion_region_2_sensitivity": {
+        "name": "Motion region 2 sensitivity"
+      },
+      "motion_region_2_threshold": {
+        "name": "Motion region 2 threshold"
+      },
+      "motion_region_3_sensitivity": {
+        "name": "Motion region 3 sensitivity"
+      },
+      "motion_region_3_threshold": {
+        "name": "Motion region 3 threshold"
+      },
+      "motion_region_4_sensitivity": {
+        "name": "Motion region 4 sensitivity"
+      },
+      "motion_region_4_threshold": {
+        "name": "Motion region 4 threshold"
+      }
+    },
+    "binary_sensor": {
+      "status_led": {
+        "name": "Status LED enabled"
+      },
+      "motion_active": {
+        "name": "Motion detected"
+      },
+      "vehicle_active": {
+        "name": "Vehicle detected"
+      },
+      "human_active": {
+        "name": "Person detected"
+      },
+      "audio_active": {
+        "name": "Abnormal sound detected"
+      },
+      "video_blind_active": {
+        "name": "Video obstruction detected"
+      },
+      "pet_active": {
+        "name": "Animal detected"
+      },
+      "storage_error": {
+        "name": "Memory card error"
+      },
+      "ptz_moving": {
+        "name": "Camera moving"
+      },
+      "event_stream_online": {
+        "name": "Event connection"
+      }
+    },
+    "sensor": {
+      "last_motion_detected": {
+        "name": "Last motion detected"
+      },
+      "last_human_detected": {
+        "name": "Last person detected"
+      },
+      "last_vehicle_detected": {
+        "name": "Last vehicle detected"
+      },
+      "storage_total": {
+        "name": "Card capacity"
+      },
+      "storage_used": {
+        "name": "Card space used"
+      },
+      "storage_free": {
+        "name": "Card space free"
+      },
+      "storage_used_percent": {
+        "name": "Card usage"
+      },
+      "ptz_pan": {
+        "name": "PTZ pan position"
+      },
+      "ptz_tilt": {
+        "name": "PTZ tilt position"
+      }
+    },
+    "camera": {
+      "main_stream": {
+        "name": "Main stream"
+      },
+      "sub_stream": {
+        "name": "Substream"
+      }
+    },
+    "button": {
+      "ptz_recall_selected_preset": {
+        "name": "Recall selected preset"
+      },
+      "ptz_left": {
+        "name": "Pan left"
+      },
+      "ptz_right": {
+        "name": "Pan right"
+      },
+      "ptz_up": {
+        "name": "Tilt up"
+      },
+      "ptz_down": {
+        "name": "Tilt down"
+      },
+      "ptz_zoom_in": {
+        "name": "Zoom in"
+      },
+      "ptz_zoom_out": {
+        "name": "Zoom out"
+      },
+      "ptz_stop": {
+        "name": "Stop directional movement"
+      },
+      "siren_pulse": {
+        "name": "Sound the siren briefly"
+      },
+      "siren_stop": {
+        "name": "Stop siren"
+      }
+    }
+  },
+  "exceptions": {
+    "preset_slot_required": {
+      "message": "Select a PTZ preset slot first."
+    },
+    "preset_slot_invalid": {
+      "message": "The camera does not support the selected PTZ preset slot."
+    },
+    "invalid_auth": {
+      "message": "The camera rejected the local credentials. Update them in the Imou Locale integration."
+    },
+    "write_failed": {
+      "message": "The camera did not confirm the requested setting."
+    },
+    "motion_read_failed": {
+      "message": "Unable to read the motion detection setting from the camera."
+    },
+    "region_camera_unavailable": {
+      "message": "Camera unavailable."
+    },
+    "invalid_region": {
+      "message": "Invalid region for this camera."
+    },
+    "region_unconfirmed": {
+      "message": "The camera did not confirm the new region."
+    },
+    "region_request_failed": {
+      "message": "Unable to read or update the region."
+    },
+    "recordings_camera_unavailable": {
+      "message": "Camera unavailable."
+    },
+    "recordings_invalid_hour": {
+      "message": "Invalid date or hour."
+    },
+    "recordings_query_failed": {
+      "message": "Cannot read the recording index."
+    }
+  },
+  "services": {
+    "goto_preset": {
+      "name": "Go to preset",
+      "fields": {
+        "preset": {
+          "name": "Preset number"
+        }
+      }
+    },
+    "save_preset": {
+      "name": "Save preset",
+      "fields": {
+        "preset": {
+          "name": "Preset number"
+        },
+        "confirm_overwrite": {
+          "name": "Confirm overwrite"
+        }
+      }
+    },
+    "get_motion_region": {
+      "name": "Read motion region",
+      "fields": {
+        "config_entry_id": {
+          "name": "Camera"
+        },
+        "region": {
+          "name": "Region"
+        }
+      }
+    },
+    "set_motion_region": {
+      "name": "Set motion region",
+      "fields": {
+        "config_entry_id": {
+          "name": "Camera"
+        },
+        "region": {
+          "name": "Region"
+        },
+        "rows": {
+          "name": "18 rows of 22 cells"
+        }
+      }
+    },
+    "get_position": {
+      "name": "Read native PTZ position",
+      "fields": {
+        "config_entry_id": {
+          "name": "Camera"
+        }
+      }
+    },
+    "list_recordings": {
+      "name": "List recordings",
+      "fields": {
+        "config_entry_id": {
+          "name": "Camera"
+        },
+        "date": {
+          "name": "Local date"
+        },
+        "hour": {
+          "name": "Local hour"
+        }
+      }
+    }
+  }
+}

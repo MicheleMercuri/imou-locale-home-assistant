@@ -1,0 +1,96 @@
+goto_preset:
+  name: Richiama un preset
+  description: Sposta la telecamera nella posizione memorizzata nello slot scelto.
+  target:
+    entity:
+      integration: imou_locale
+      domain: camera
+  fields:
+    preset:
+      required: true
+      name: Numero di preset
+      selector:
+        number:
+          min: 1
+          max: 25
+          mode: box
+save_preset:
+  name: Salva la posizione in un preset
+  description: Memorizza la posizione attuale della telecamera nello slot scelto.
+  target:
+    entity:
+      integration: imou_locale
+      domain: camera
+  fields:
+    preset:
+      required: true
+      name: Numero di preset
+      selector:
+        number:
+          min: 1
+          max: 25
+          mode: box
+    confirm_overwrite:
+      default: false
+      name: Conferma sovrascrittura
+      description: Consenti il salvataggio anche quando lo slot è occupato o il suo contenuto è sconosciuto.
+      selector:
+        boolean:
+get_motion_region:
+  name: Leggi area di movimento
+  description: Restituisce 18 righe di 22 celle per l’area selezionata.
+  fields:
+    config_entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: imou_locale
+    region:
+      required: true
+      selector:
+        number: {min: 1, max: 4, step: 1, mode: box}
+set_motion_region:
+  name: Imposta area di movimento
+  description: Sostituisce una sola area e ne verifica il contenuto.
+  fields:
+    config_entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: imou_locale
+    region:
+      required: true
+      selector:
+        number: {min: 1, max: 4, step: 1, mode: box}
+    rows:
+      name: Righe
+      required: true
+      description: 18 stringhe di 22 cifre. Da sinistra, 1 include e 0 esclude la cella.
+      selector:
+        object:
+get_position:
+  name: Leggi posizione
+  description: Restituisce le coordinate native dei motori pan e tilt e, se disponibile, il loro stato.
+  fields:
+    config_entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: imou_locale
+list_recordings:
+  name: Elenca registrazioni
+  description: Restituisce inizio, fine e durata dei segmenti della scheda per l’ora selezionata.
+  fields:
+    config_entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: imou_locale
+    date:
+      required: true
+      selector:
+        date:
+    hour:
+      required: true
+      selector:
+        number: {min: 0, max: 23, step: 1, mode: box}

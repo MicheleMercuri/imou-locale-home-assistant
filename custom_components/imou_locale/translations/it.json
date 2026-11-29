@@ -1,0 +1,437 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Inserisci l’indirizzo IPv4 e le credenziali locali della telecamera Imou.",
+        "data": {
+          "host": "Indirizzo IPv4 della telecamera",
+          "port": "Porta TCP della telecamera",
+          "username": "Nome utente locale",
+          "password": "Password locale"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Inserisci le credenziali locali aggiornate della telecamera.",
+        "data": {
+          "username": "Nome utente locale",
+          "password": "Password locale"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossibile leggere lo stato. Controlla l’indirizzo IP, la porta e il collegamento di rete della telecamera.",
+      "invalid_auth": "La telecamera non accetta le credenziali locali inserite.",
+      "invalid_host": "Inserisci l’indirizzo IPv4 locale della telecamera.",
+      "motion_unavailable": "La telecamera non rende disponibile il controllo del rilevamento movimento."
+    },
+    "abort": {
+      "already_configured": "Questa telecamera è già configurata.",
+      "reauth_successful": "Credenziali aggiornate."
+    }
+  },
+  "entity": {
+    "switch": {
+      "motion_detection": {
+        "name": "Rilevamento movimento"
+      },
+      "motion_recording": {
+        "name": "Registra su movimento"
+      },
+      "motion_snapshot": {
+        "name": "Scatta foto su movimento"
+      },
+      "smart_motion": {
+        "name": "Rilevamento intelligente"
+      },
+      "human_detection": {
+        "name": "Filtro persone"
+      },
+      "vehicle_detection": {
+        "name": "Filtro veicoli"
+      },
+      "audio_detection": {
+        "name": "Rilevamento audio"
+      },
+      "audio_anomaly_detection": {
+        "name": "Rilevamento suoni anomali"
+      },
+      "privacy_mode": {
+        "name": "Modalità privacy"
+      },
+      "image_mirror": {
+        "name": "Immagine speculare"
+      },
+      "image_flip": {
+        "name": "Capovolgi immagine"
+      },
+      "osd_timestamp": {
+        "name": "Data e ora in sovrimpressione"
+      },
+      "osd_weekday": {
+        "name": "Giorno della settimana in sovrimpressione"
+      },
+      "osd_channel_title": {
+        "name": "Nome canale in sovrimpressione"
+      },
+      "audio_denoise": {
+        "name": "Riduzione rumore microfono"
+      },
+      "main_stream_audio": {
+        "name": "Audio del flusso principale"
+      },
+      "sub_stream_audio": {
+        "name": "Audio del flusso secondario"
+      }
+    },
+    "select": {
+      "ptz_preset_slot": {
+        "name": "Slot preset PTZ",
+        "state": {
+          "none": "Nessuno slot selezionato"
+        }
+      },
+      "smart_sensitivity": {
+        "name": "Sensibilità del rilevamento intelligente",
+        "state": {
+          "low": "Bassa",
+          "middle": "Media",
+          "high": "Alta"
+        }
+      },
+      "record_mode": {
+        "name": "Modalità di registrazione",
+        "state": {
+          "auto": "Automatico",
+          "manual": "Manuale",
+          "stop": "Arrestata"
+        }
+      },
+      "illuminator_day": {
+        "name": "Illuminatore IR · profilo giorno",
+        "state": {
+          "auto": "Automatico",
+          "manual": "Manuale",
+          "off": "Spento"
+        }
+      },
+      "day_night_day": {
+        "name": "Colore o bianco e nero · profilo giorno",
+        "state": {
+          "auto": "Automatico",
+          "color": "Colore",
+          "black_white": "Bianco e nero"
+        }
+      },
+      "illuminator_night": {
+        "name": "Illuminatore IR · profilo notte",
+        "state": {
+          "auto": "Automatico",
+          "manual": "Manuale",
+          "off": "Spento"
+        }
+      },
+      "day_night_night": {
+        "name": "Colore o bianco e nero · profilo notte",
+        "state": {
+          "auto": "Automatico",
+          "color": "Colore",
+          "black_white": "Bianco e nero"
+        }
+      },
+      "illuminator_normal": {
+        "name": "Illuminatore IR · profilo normale",
+        "state": {
+          "auto": "Automatico",
+          "manual": "Manuale",
+          "off": "Spento"
+        }
+      },
+      "day_night_normal": {
+        "name": "Colore o bianco e nero · profilo normale",
+        "state": {
+          "auto": "Automatico",
+          "color": "Colore",
+          "black_white": "Bianco e nero"
+        }
+      }
+    },
+    "number": {
+      "image_hue_1": {
+        "name": "Tonalità immagine · profilo 1"
+      },
+      "image_hue_2": {
+        "name": "Tonalità immagine · profilo 2"
+      },
+      "image_hue_3": {
+        "name": "Tonalità immagine · profilo 3"
+      },
+      "audio_sensitivity": {
+        "name": "Sensibilità suoni anomali"
+      },
+      "microphone_volume": {
+        "name": "Volume microfono"
+      },
+      "speaker_volume": {
+        "name": "Volume altoparlante"
+      },
+      "image_brightness_1": {
+        "name": "Luminosità immagine · profilo 1"
+      },
+      "image_contrast_1": {
+        "name": "Contrasto immagine · profilo 1"
+      },
+      "image_saturation_1": {
+        "name": "Saturazione immagine · profilo 1"
+      },
+      "image_brightness_2": {
+        "name": "Luminosità immagine · profilo 2"
+      },
+      "image_contrast_2": {
+        "name": "Contrasto immagine · profilo 2"
+      },
+      "image_saturation_2": {
+        "name": "Saturazione immagine · profilo 2"
+      },
+      "image_brightness_3": {
+        "name": "Luminosità immagine · profilo 3"
+      },
+      "image_contrast_3": {
+        "name": "Contrasto immagine · profilo 3"
+      },
+      "image_saturation_3": {
+        "name": "Saturazione immagine · profilo 3"
+      },
+      "motion_region_1_sensitivity": {
+        "name": "Sensibilità area movimento 1"
+      },
+      "motion_region_1_threshold": {
+        "name": "Soglia area movimento 1"
+      },
+      "motion_region_2_sensitivity": {
+        "name": "Sensibilità area movimento 2"
+      },
+      "motion_region_2_threshold": {
+        "name": "Soglia area movimento 2"
+      },
+      "motion_region_3_sensitivity": {
+        "name": "Sensibilità area movimento 3"
+      },
+      "motion_region_3_threshold": {
+        "name": "Soglia area movimento 3"
+      },
+      "motion_region_4_sensitivity": {
+        "name": "Sensibilità area movimento 4"
+      },
+      "motion_region_4_threshold": {
+        "name": "Soglia area movimento 4"
+      }
+    },
+    "binary_sensor": {
+      "status_led": {
+        "name": "Abilitazione LED di stato"
+      },
+      "motion_active": {
+        "name": "Movimento rilevato"
+      },
+      "vehicle_active": {
+        "name": "Veicolo rilevato"
+      },
+      "human_active": {
+        "name": "Persona rilevata"
+      },
+      "audio_active": {
+        "name": "Suono anomalo rilevato"
+      },
+      "video_blind_active": {
+        "name": "Oscuramento video rilevato"
+      },
+      "pet_active": {
+        "name": "Animale rilevato"
+      },
+      "storage_error": {
+        "name": "Errore scheda di memoria"
+      },
+      "ptz_moving": {
+        "name": "Movimento della telecamera"
+      },
+      "event_stream_online": {
+        "name": "Connessione eventi"
+      }
+    },
+    "sensor": {
+      "last_motion_detected": {
+        "name": "Ultimo movimento rilevato"
+      },
+      "last_human_detected": {
+        "name": "Ultima persona rilevata"
+      },
+      "last_vehicle_detected": {
+        "name": "Ultimo veicolo rilevato"
+      },
+      "storage_total": {
+        "name": "Capacità scheda"
+      },
+      "storage_used": {
+        "name": "Spazio utilizzato"
+      },
+      "storage_free": {
+        "name": "Spazio libero"
+      },
+      "storage_used_percent": {
+        "name": "Utilizzo scheda"
+      },
+      "ptz_pan": {
+        "name": "Posizione orizzontale PTZ"
+      },
+      "ptz_tilt": {
+        "name": "Posizione verticale PTZ"
+      }
+    },
+    "camera": {
+      "main_stream": {
+        "name": "Diretta principale"
+      },
+      "sub_stream": {
+        "name": "Diretta secondaria"
+      }
+    },
+    "button": {
+      "ptz_recall_selected_preset": {
+        "name": "Richiama preset selezionato"
+      },
+      "ptz_left": {
+        "name": "Ruota a sinistra"
+      },
+      "ptz_right": {
+        "name": "Ruota a destra"
+      },
+      "ptz_up": {
+        "name": "Inclina verso l’alto"
+      },
+      "ptz_down": {
+        "name": "Inclina verso il basso"
+      },
+      "ptz_zoom_in": {
+        "name": "Aumenta zoom"
+      },
+      "ptz_zoom_out": {
+        "name": "Riduci zoom"
+      },
+      "ptz_stop": {
+        "name": "Ferma movimento direzionale"
+      },
+      "siren_pulse": {
+        "name": "Suona brevemente la sirena"
+      },
+      "siren_stop": {
+        "name": "Arresta sirena"
+      }
+    }
+  },
+  "exceptions": {
+    "preset_slot_required": {
+      "message": "Seleziona prima uno slot preset PTZ."
+    },
+    "preset_slot_invalid": {
+      "message": "Lo slot preset PTZ richiesto non è supportato dalla telecamera."
+    },
+    "invalid_auth": {
+      "message": "La telecamera ha rifiutato le credenziali locali. Aggiornale nella configurazione di Imou Locale."
+    },
+    "write_failed": {
+      "message": "La telecamera non ha confermato l’impostazione richiesta."
+    },
+    "motion_read_failed": {
+      "message": "Impossibile rileggere dalla telecamera lo stato del rilevamento movimento."
+    },
+    "region_camera_unavailable": {
+      "message": "Telecamera non disponibile."
+    },
+    "invalid_region": {
+      "message": "L’area richiesta non è valida per questa telecamera."
+    },
+    "region_unconfirmed": {
+      "message": "Il dispositivo non ha confermato la nuova area."
+    },
+    "region_request_failed": {
+      "message": "Impossibile leggere o aggiornare l’area."
+    },
+    "recordings_camera_unavailable": {
+      "message": "Telecamera non disponibile."
+    },
+    "recordings_invalid_hour": {
+      "message": "Data o ora non valida."
+    },
+    "recordings_query_failed": {
+      "message": "Impossibile leggere l’indice delle registrazioni."
+    }
+  },
+  "services": {
+    "goto_preset": {
+      "name": "Richiama un preset",
+      "fields": {
+        "preset": {
+          "name": "Numero preset"
+        }
+      }
+    },
+    "save_preset": {
+      "name": "Salva posizione in un preset",
+      "fields": {
+        "preset": {
+          "name": "Numero preset"
+        },
+        "confirm_overwrite": {
+          "name": "Conferma sovrascrittura"
+        }
+      }
+    },
+    "get_motion_region": {
+      "name": "Leggi area di movimento",
+      "fields": {
+        "config_entry_id": {
+          "name": "Telecamera"
+        },
+        "region": {
+          "name": "Area"
+        }
+      }
+    },
+    "set_motion_region": {
+      "name": "Imposta area di movimento",
+      "fields": {
+        "config_entry_id": {
+          "name": "Telecamera"
+        },
+        "region": {
+          "name": "Area"
+        },
+        "rows": {
+          "name": "Griglia di 18 righe da 22 celle"
+        }
+      }
+    },
+    "get_position": {
+      "name": "Leggi posizione nativa",
+      "fields": {
+        "config_entry_id": {
+          "name": "Telecamera"
+        }
+      }
+    },
+    "list_recordings": {
+      "name": "Elenca registrazioni",
+      "fields": {
+        "config_entry_id": {
+          "name": "Telecamera"
+        },
+        "date": {
+          "name": "Data locale"
+        },
+        "hour": {
+          "name": "Ora locale"
+        }
+      }
+    }
+  }
+}
